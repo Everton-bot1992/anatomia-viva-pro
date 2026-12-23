@@ -1,0 +1,39 @@
+{
+  "name": "Anatomia Viva Pro",
+  "short_name": "Anatomia Viva Pro",
+  "description": "Musculatura com origem, inserção e ação, ossos, nervos e veias, biomecânica e cinesiologia com graus de movimento, aparelhos certo × errado, vídeos dos movimentos, cardio, whey e suplementos, com o Professor Viva.",
+  "lang": "pt-BR",
+  "id": ".",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071527",
+  "theme_color": "#071527",
+  "icons": [
+    {
+      "src": "icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

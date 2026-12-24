@@ -1,4 +1,4 @@
-const CACHE = 'anatomia-viva-pro-v1';
+const CACHE = 'anatomia-viva-pro-v2';
 const APP_SHELL = ['./','index.html','manifest.webmanifest','apple-touch-icon.png','icon-96.png','icon-192.png','icon-512.png','icon-maskable-512.png'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
